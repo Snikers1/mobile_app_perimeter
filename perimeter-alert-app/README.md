@@ -8,8 +8,6 @@
 DRONE T-000085 multirotor 20:32:08 Pos 47.37009, 38.93083 alt 307m 128km/h heading S 189* obj 'Mock object' 1.9 km
 ```
 
-> **Статус проверки.** Код написан, но на машине, где он создавался, нет Node.js / JDK 17 / Android SDK, поэтому сборка APK, парсер-тест и запуск на телефоне **не выполнялись**. Первый прогон по этой инструкции — это и есть первичная проверка. Особенно проверьте на реальном устройстве п. 6 (формат broadcast от Meshtastic).
-
 ---
 
 ## 1. Структура
@@ -52,7 +50,6 @@ perimeter-alert-app/
 ## 3. Быстрая проверка карты и дизайна в браузере (без Android)
 
 ```powershell
-cd "C:\Users\kalinicheva\Desktop\План участка\perimeter-alert-app"
 npm install
 npm test            # проверка парсера
 npm run serve       # http://localhost:8080
