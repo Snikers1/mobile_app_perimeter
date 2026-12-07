@@ -1,9 +1,0 @@
-{
-  "appId": "ru.perimeter.meshalert",
-  "appName": "Периметр Алерт",
-  "webDir": "www",
-  "backgroundColor": "#0b1220",
-  "android": {
-    "allowMixedContent": false
-  }
-}
