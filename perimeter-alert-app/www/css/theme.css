@@ -1,0 +1,22 @@
+/* ДИЗАЙН-ТОКЕНЫ — тёмная тема «Система мониторинга воздушного пространства» */
+:root {
+  --bg-0: #070d18;
+  --bg-1: #0b1220;
+  --bg-2: #111b2e;
+  --bg-3: #172540;
+  --line: rgba(120, 160, 220, .18);
+  --text: #e8eefc;
+  --text-dim: #8fa3c7;
+  --accent: #3b9bff;          /* активная вкладка, кнопка «Открыть» */
+  --accent-bg: rgba(59, 155, 255, .16);
+  --danger: #ff3b3b;          /* ВЫСОКАЯ угроза, тревога */
+  --warn: #ff9f1a;            /* СРЕДНЯЯ угроза */
+  --ok: #2fd36b;              /* НИЗКАЯ угроза / РЛС */
+  --zone-crit: rgba(255, 59, 59, .55);
+  --zone-perim: rgba(59, 155, 255, .8);
+  --radius: 14px;
+  --radius-sm: 10px;
+  --font: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --topbar-h: 52px;
+  --nav-h: 58px;
+}
